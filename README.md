@@ -1,27 +1,4 @@
+# WorldDominion.io — Total Conquest
+Independent single-player Canvas 2D conquest prototype. Upload all five files to the repository root. Render static site: publish directory `.`, build command `echo Ready`. No CDN or server required. Natural Earth low-resolution public-domain geography rasterized to one-degree cells; Antarctica omitted. Fictional AI factions. Click land to spawn, click a destination to expand along land, choose construction then an owned tile. Drag and scroll to navigate. Local save every 30 seconds. No multiplayer, naval travel or diplomacy. Borders are tile-based, not modern political boundaries.
 
-# WorldDominion Political 3D
-
-## Prototype 02
-
-Replace all five files in the GitHub repository root.
-
-Render static site publish directory: `.`
-
-Babylon.js loads from its CDN; internet required.
-
-Natural Earth simplified historical country geometry
-is embedded in map.js.
-
-The political map is a texture on a 3D ground plane,
-avoiding the previous terrain cell renderer.
-
-Tanks and factories are actual 3D meshes.
-
-Country selection, income and movement are prototype
-mechanics; no combat, diplomacy, elevation or saving.
-
-Country labels and city coverage are limited.
-
-Not a Roblox recreation.
-
-Browser rendering must be tested after deployment.
+Advanced Warfare: silos launch abstract strikes, shields intercept nearby strikes, radar extends shield coverage, barracks recruit troops, banks earn income, bunkers resist capture and survive strikes. AI can build and launch missiles. Existing local saves are supported. No naval mechanics yet.
