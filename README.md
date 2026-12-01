@@ -1,2 +1,2 @@
-# WorldDominion-3D
-Real-time 3D geopolitical strategy game
+# WorldDominion 3D — Prototype 01
+Static Babylon.js browser prototype. Upload the contents of this folder to the root of your GitHub repository. In Render create a Static Site, connect the repository, leave build command blank (or use `echo ready` if required), publish directory `.`. Internet access is required for the Babylon.js CDN. No backend required. Map polygons reused from the previous Natural Earth-based project; boundaries are simplified. Terrain elevation is procedural, not measured. Three regional theatres, basic tank movement, factory income; no warfare or saves yet. Changing theatre resets progress.
