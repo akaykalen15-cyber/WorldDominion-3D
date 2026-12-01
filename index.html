@@ -5,7 +5,7 @@
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width,initial-scale=1">
 
-    <title>WorldDominion — Territorial Warfare</title>
+    <title>WorldDominion.io — Military Command</title>
 
     <link rel="stylesheet" href="style.css">
 </head>
@@ -15,7 +15,7 @@
     <header>
         <b>WORLD<span>DOMINION</span>.IO</b>
 
-        <small>TERRITORIAL WARFARE / HD ALPHA</small>
+        <small>MILITARY COMMAND / V1.0</small>
 
         <button id="reset">New match</button>
         <button id="pause">Pause</button>
@@ -42,7 +42,27 @@
 
         <aside>
 
-            <h2>National command</h2>
+            <h2>National Command</h2>
+
+            <!-- Military Career -->
+
+            <h3>Military Career</h3>
+
+            <div id="career"></div>
+
+            <select id="command" disabled>
+                <option>Defend territory</option>
+                <option>Attack objective</option>
+                <option>Regroup</option>
+            </select>
+
+            <button id="plan">
+                Set personal objective
+            </button>
+
+            <div id="objective"></div>
+
+            <!-- National Statistics -->
 
             <div id="stats"></div>
 
@@ -62,6 +82,8 @@
                 Click land near your border to expand or attack.
                 Drag to pan; scroll to zoom.
             </p>
+
+            <!-- Construction -->
 
             <h3>Construction</h3>
 
@@ -111,7 +133,23 @@
                 Radar extends interception coverage.
             </p>
 
-            <h3>Leaderboard</h3>
+            <!-- Global Leaderboard -->
+
+            <h3>Global Leaderboard</h3>
+
+            <select id="ranking">
+                <option value="troops">
+                    Military Troops
+                </option>
+
+                <option value="pop">
+                    Population
+                </option>
+
+                <option value="tiles">
+                    Territory
+                </option>
+            </select>
 
             <div id="board"></div>
 
@@ -121,7 +159,10 @@
 
     </main>
 
+    <!-- Game Engine -->
+
     <script src="map.js"></script>
+    <script src="career.js"></script>
     <script src="game.js"></script>
 
 </body>
