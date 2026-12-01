@@ -4,7 +4,9 @@
 <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width,initial-scale=1">
-    <title>WorldDominion.io — Advanced Warfare</title>
+
+    <title>WorldDominion — Territorial Warfare</title>
+
     <link rel="stylesheet" href="style.css">
 </head>
 
@@ -12,7 +14,8 @@
 
     <header>
         <b>WORLD<span>DOMINION</span>.IO</b>
-        <small>ADVANCED WARFARE / ALPHA</small>
+
+        <small>TERRITORIAL WARFARE / HD ALPHA</small>
 
         <button id="reset">New match</button>
         <button id="pause">Pause</button>
@@ -22,6 +25,7 @@
     <main>
 
         <section>
+
             <canvas id="map"></canvas>
 
             <div id="hint">
@@ -33,6 +37,7 @@
                 <button id="minus">−</button>
                 <button id="fit">World</button>
             </div>
+
         </section>
 
         <aside>
@@ -45,11 +50,12 @@
                 Attack strength
                 <b id="pct">35%</b>
 
-                <input id="attack"
-                       type="range"
-                       min="5"
-                       max="90"
-                       value="35">
+                <input
+                    id="attack"
+                    type="range"
+                    min="5"
+                    max="90"
+                    value="35">
             </label>
 
             <p>
