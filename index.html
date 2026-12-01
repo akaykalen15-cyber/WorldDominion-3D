@@ -1,52 +1,122 @@
 
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width,initial-scale=1">
-    <title>WorldDominion | Political 3D</title>
+    <title>WorldDominion.io — Advanced Warfare</title>
     <link rel="stylesheet" href="style.css">
 </head>
+
 <body>
+
     <header>
-        <strong>WORLD<span>DOMINION</span> / 3D</strong>
-        <small>POLITICAL MAP • PROTOTYPE 02</small>
-        <button id="home">World view</button>
-        <button id="europe">Europe</button>
-        <button id="tilt">Tilt / overhead</button>
+        <b>WORLD<span>DOMINION</span>.IO</b>
+        <small>ADVANCED WARFARE / ALPHA</small>
+
+        <button id="reset">New match</button>
+        <button id="pause">Pause</button>
+        <button id="save">Save</button>
     </header>
 
     <main>
+
         <section>
-            <canvas id="world" tabindex="0"></canvas>
-            <div id="notice">Loading Babylon.js…</div>
-            <div class="hint">
-                Click country or tank · Right click land to move ·
-                Drag to orbit · Wheel to zoom · Ctrl + drag to pan
+            <canvas id="map"></canvas>
+
+            <div id="hint">
+                Choose any land tile to establish your nation.
+            </div>
+
+            <div id="zoom">
+                <button id="plus">+</button>
+                <button id="minus">−</button>
+                <button id="fit">World</button>
             </div>
         </section>
 
         <aside>
+
             <h2>National command</h2>
-            <label for="nation">PLAY AS</label>
-            <select id="nation"></select>
-            <h3 id="country">Select a nation</h3>
-            <p id="population"></p>
-            <p id="cash"></p>
-            <p id="unit">No division selected</p>
-            <button id="recruit">Recruit tank · $500</button>
-            <button id="factory">Build factory · $800</button>
-            <h3>Operations</h3>
-            <p id="log">Choose a country to start.</p>
-            <p class="muted">
-                Prototype: movement and economy only.
-                No warfare or diplomacy yet.
+
+            <div id="stats"></div>
+
+            <label>
+                Attack strength
+                <b id="pct">35%</b>
+
+                <input id="attack"
+                       type="range"
+                       min="5"
+                       max="90"
+                       value="35">
+            </label>
+
+            <p>
+                Click land near your border to expand or attack.
+                Drag to pan; scroll to zoom.
             </p>
+
+            <h3>Construction</h3>
+
+            <button data-build="city">
+                City · $300
+            </button>
+
+            <button data-build="factory">
+                Factory · $450
+            </button>
+
+            <button data-build="defence">
+                Defence post · $200
+            </button>
+
+            <button data-build="silo">
+                Missile silo · $900
+            </button>
+
+            <button data-build="shield">
+                Anti-missile defence · $700
+            </button>
+
+            <button data-build="radar">
+                Radar station · $350
+            </button>
+
+            <button data-build="barracks">
+                Barracks · $500
+            </button>
+
+            <button data-build="bank">
+                Bank · $650
+            </button>
+
+            <button data-build="bunker">
+                Bunker · $400
+            </button>
+
+            <button data-build="strike">
+                Launch missile · $250
+            </button>
+
+            <p>
+                Choose a building, then click your territory.
+                For missiles, click enemy territory.
+                Radar extends interception coverage.
+            </p>
+
+            <h3>Leaderboard</h3>
+
+            <div id="board"></div>
+
+            <p id="log"></p>
+
         </aside>
+
     </main>
 
-    <script src="https://cdn.babylonjs.com/babylon.js"></script>
     <script src="map.js"></script>
     <script src="game.js"></script>
+
 </body>
 </html>
