@@ -1,4 +1,6 @@
-# WorldDominion.io — Total Conquest
-Independent single-player Canvas 2D conquest prototype. Upload all five files to the repository root. Render static site: publish directory `.`, build command `echo Ready`. No CDN or server required. Natural Earth low-resolution public-domain geography rasterized to one-degree cells; Antarctica omitted. Fictional AI factions. Click land to spawn, click a destination to expand along land, choose construction then an owned tile. Drag and scroll to navigate. Local save every 30 seconds. No multiplayer, naval travel or diplomacy. Borders are tile-based, not modern political boundaries.
+# WorldDominion.io — Territorial Warfare
+Upload all five files to repository root. Render static publish directory: `.`. No build or CDN required.
 
-Advanced Warfare: silos launch abstract strikes, shields intercept nearby strikes, radar extends shield coverage, barracks recruit troops, banks earn income, bunkers resist capture and survive strikes. AI can build and launch missiles. Existing local saves are supported. No naval mechanics yet.
+1440 × 600 land grid (0.25 degrees), rasterized from Natural Earth 1:110m public-domain country geometry. Antarctica omitted. Coastlines are generalized, not survey-grade. Territory is still grid-based; extreme zoom reveals cells. Existing Advanced Warfare mechanics retained, with finer attack steps and recalibrated land income and missile coverage. New save key; old saves remain separate.
+
+Click land to spawn, click another tile to expand, drag to pan, scroll to zoom. Select construction then click owned land; missile launch targets enemy land.
